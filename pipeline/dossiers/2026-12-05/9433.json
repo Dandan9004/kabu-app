@@ -1,0 +1,71 @@
+{
+ "code": "9433",
+ "name": "KDDI",
+ "sector": "情報・通信業",
+ "market": "プライム（内国株式）",
+ "media_count": 40,
+ "news": [
+  {
+   "count": 6,
+   "date": "2026-12-04",
+   "title": "ドローンを人手不足の解消に、インフラ点検から宅配まで KDDIスマートドローンが描く「空のフィジカルAI」",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LY0FBMXNUcHFZNUNSeHMwX0EteWxjQ0hEWXItQ3BOYy1xVEhHTUY0bTF4WTRnSEZUMzFSS01neV9nb05NTXBHdF9PNUVJUXVJT3dBU0JrNGd5d1dGT1VWYTFRZXFnak0?oc=5",
+   "outlets": "ケータイ Watch・KDDIスマートドローン株式会社 ほか4"
+  },
+  {
+   "count": 4,
+   "date": "2026-12-04",
+   "title": "電波の届かない地熱発電所をつなぐ！ au Starlink Stationが変えた現場の日常",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidGJSaUpzbGw3eU9Mem5XX3hfdUtRVmxVRG5BYUE5WDlqYmVBNTNLTVFnc3ltRERacTh1Y0hYQ3M1UUFxZHptOWFKaVF4YklhOW5veVE5eTc4dVVuOHRmaVpn?oc=5",
+   "outlets": "Spark Journal by KDDI・電波タイムズ ほか2"
+  },
+  {
+   "count": 4,
+   "date": "2026-12-04",
+   "title": "携帯圏外でもドローンを遠隔運航 KDDI、スターリンクと直接つなぎ2027年春から先行提供",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPcEQxNW1Gb1RPX19ZZlhtVjZkazhFbU5YTkdSMjlDX240V3ZzTldJaGxlOTFzeks3bWlEdlpaX0dtemdQRDhpZl9rR3FCSVg2QlE?oc=5",
+   "outlets": "CNET Japan・au Webポータル ほか2"
+  },
+  {
+   "count": 3,
+   "date": "2026-12-04",
+   "title": "KDDI、常設ドローンポートを共同利用する「SmartDrone Charter」開始--必要な時だけ遠隔運航を依頼",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fLTFwRGM4amJjQmVIa05yaDRWZC0xa1lJU0t6VVJEV1pIVGMtZmdIV19zOTM0YVpsVVV3a3VmNEpDckZNMGZMUVp5Vy03U3lQVWxZ?oc=5",
+   "outlets": "ZDNET Japan・LOGISTICS TODAY ほか1"
+  },
+  {
+   "count": 3,
+   "date": "2026-12-04",
+   "title": "KDDI、ドローンを必要な時に「チャーター」可能なサービス開始",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FVXRKVDB0T0RoRTdJMHNtTGc4ajlRUHJXaXA4ZjRNLVp2MjZCS1V5clNUMWtoUDZid1lFNkMtYkg4eVJPZGxLaThsZw?oc=5",
+   "outlets": "LOGI-BIZ online・DRONE.jp ほか1"
+  }
+ ],
+ "headlines": [
+  "電波の届かない地熱発電所をつなぐ！ au Starlink Stationが変えた現場の日常 - Spark Journal by KDDI",
+  "KDDI、常設ドローンポートを共同利用する「SmartDrone Charter」開始--必要な時だけ遠隔運航を依頼 - ZDNET Japan",
+  "KDDI、ドローンを必要な時に「チャーター」可能なサービス開始 - LOGI-BIZ online",
+  "KDDIなど、常設ドローンポートの共用開始 - LOGISTICS TODAY",
+  "KDDI「ドローンを必要ときに呼べる」サービスに「ニーズは確実にある」 全国に1000拠点のポート設置へ - ITmedia",
+  "携帯圏外でもドローンを遠隔運航 KDDI、スターリンクと直接つなぎ2027年春から先行提供 - CNET Japan",
+  "KDDI、8年ぶりにINFOBAR新機種発表 - 日経クロストレンド",
+  "KDDI、混雑下でも安定伝送実現 Starlink活用しゴルフ中継 - 電波タイムズ",
+  "携帯圏外でもドローンを遠隔運航 KDDI、スターリンクと直接つなぎ2027年春から先行提供 - au Webポータル",
+  "全国1000拠点、10分以内に駆けつけるドローン網へ KDDIがポート共用とStarlink対応 - マイナビニュース",
+  "KDDI、ドローン通信が衛星直接通信に対応。圏外エリアでの遠隔運航へ、27年春から先行提供 - DRONE.jp",
+  "ドローンを人手不足の解消に、インフラ点検から宅配まで KDDIスマートドローンが描く「空のフィジカルAI」 - ケータイ Watch",
+  "KDDI Open Innovation Fund V、エンタープライズ向け生成AIプラットフォームを開発・提供するカサナレに出資 | 2026年 | News - KDDI",
+  "KDDI、企業向けにドローン貸し出し 28年度までに拠点1000カ所 - 日本経済新聞",
+  "「KDDIスマートドローンパートナーズ」で各社の事業成長を後押しする支援プログラムを開始 - KDDIスマートドローン株式会社",
+  "KDDI、ドローンを衛星直接通信に対応 携帯圏外で遠隔運航 - Impress Watch",
+  "KDDIスマートドローンがイベント 遠隔運航の新サービスや衛星直接通信対応を発表 - ビジネスネットワーク",
+  "KDDI、衛星直結でドローンを圏外運航 2027年春から先行提供 - BigGo ファイナンス",
+  "KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算 - 日経クロステック",
+  "KDDI が Ponta パスの商用開発で AI-DLC を実践、API 17 本を 5 営業日で開発 - Amazon Web Services (AWS)"
+ ],
+ "disclosures": [],
+ "calc": {
+  "fundamental": null,
+  "investor": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "code": "9008",
+ "name": "京王電鉄",
+ "sector": "陸運業",
+ "market": "プライム（内国株式）",
+ "media_count": 37,
+ "news": [
+  {
+   "count": 13,
+   "date": "2026-12-04",
+   "title": "京王電鉄、情報漏えい1100万人規模で補償方針を転換 悪用確認なら個別対応",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zaF9oZWVwRlEwMjVQczMyNlltem9uTXhpQ1NlUTFSbzlGS3FORmt3d3p2NHItLVl4blBjdGlTcmh5M0t3alVic0J1YnBtdDUyODdiYVRQcW94dExmcXBGS2MwT29LQzgxelVlVjRENENWR3FC?oc=5",
+   "outlets": "BigGo ファイナンス・新潟日報 ほか11"
+  },
+  {
+   "count": 6,
+   "date": "2026-12-04",
+   "title": "京王電鉄、ランサムウエア被害で今期営業利益予想を下方修正 ホテル収入減",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmFYbDFvaGJEVVdXN28taFZlei1SbnNtMTRvSGZYYnpGMzZVcTBEX0lqU3M3Ym1aZFg5MDkwOFpRVi02V2JRQ1RfZ2NlZjJhNXZfdnBFOGprRmRod045NzlidHdLS0lBeUFxdS1id1RYb1Q0SVlQNHpzdk9YcVRyaDRFVVhjYjFxZGNfajFxRFY?oc=5",
+   "outlets": "Reuters・合同会社ロケットボーイズ ほか4"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-04",
+   "title": "京王電鉄 サイバー攻撃による情報漏えい謝罪 現時点で補償は検討せず",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KNkpqUmpLYkxxamQwYkY4bVdGWk93Zi1naUpXXzU5a0ZEeXRya0hoemJEOUJXX1ZUaEU1ZlVWTHZYSXdwb2JkY24zVFFqajZ6VTJxTTJFSmczUF83WWZQUmxjSUo3S0R0VHp1MEFPRENIQQ?oc=5",
+   "outlets": "テレ朝NEWS・NHKニュース"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-04",
+   "title": "京王電鉄が京王線・初代5000系引退30周年企画 記念乗車券販売も",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FRmpZay1fTUx4cm8zcV9KU0NNLVVCRlZLNXdpaTktMnhUSG5rbFFoMFdrUVUzZFJLRDVULTlBZkFMNDNZRFh0T09ZVVo1dGxUUmRqeA?oc=5",
+   "outlets": "八王子経済新聞・多摩ポン"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-03",
+   "title": "『ペルソナ４ リバイバル』×京王電鉄コラボ！ スタンプラリーや記念乗車券、ラッピングトレインが12月19日から",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LQmR3RU95NVpUd0lXMG9lakpQWHFXS3ZITzdNZm5wNzZMTm5DUGV5bl9DUVZNdEtpYzByczN1ZmFlT3FoaU5hc1REdTB1SXZVUVp3UXJ1WDRqX3Y4M3lhUg?oc=5",
+   "outlets": "AppBank・ペルソナチャンネル"
+  }
+ ],
+ "headlines": [
+  "京王電鉄 サイバー攻撃による情報漏えい謝罪 現時点で補償は検討せず - テレ朝NEWS",
+  "京王電鉄[9008]：株式報酬制度の継続に伴う自己株式の処分に関するお知らせ 2026年12月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
+  "京王電鉄が京王線・初代5000系引退30周年企画 記念乗車券販売も - 八王子経済新聞",
+  "京王電鉄 サイバー攻撃で営業利益見通しを20億円下方修正 - NHKニュース",
+  "京王電鉄、ランサムウエア被害で今期営業利益予想を下方修正 ホテル収入減 - Reuters",
+  "京王電鉄、情報漏えい1100万人規模で補償方針を転換 悪用確認なら個別対応 - BigGo ファイナンス",
+  "京王電鉄、営業利益２０億円下方修正 ２７年３月期予想、ホテル業で減収 決算 - カナロコ",
+  "京王電鉄、ランサムウェア被害などで通期業績予想を下方修正 営業収益30億円・営業利益20億円減、京王プレッソインの宿泊収入に影響|セキュリティニュースのセキュリティ対策Lab - 合同会社ロケットボーイズ",
+  "京王電鉄、ランサムウエア被害で今期営業利益予想を下方修正 ホテル収入減 - ニューズウィーク日本版",
+  "京王電鉄、情報漏えいの補償検討 サイバー攻撃、悪用確認で - 新潟日報",
+  "京王電鉄、情報漏えいの補償検討 サイバー攻撃、悪用確認で - 西日本新聞me",
+  "京王電鉄、情報漏えいの補償検討 - 大分合同新聞",
+  "京王電鉄、情報漏えいの補償検討 - 山陰中央新報デジタル",
+  "京王電鉄、ランサムウエア被害で今期営業利益予想を下方修正 ホテル収入減 - Infoseek",
+  "京王電鉄、情報漏えいの補償検討 - 下野新聞社",
+  "京王電鉄、情報漏えいの補償検討／サイバー攻撃、悪用確認で - 四国新聞",
+  "京王電鉄、情報漏えいの補償検討 - 中国新聞デジタル",
+  "京王電鉄、ランサムウエア被害で今期営業利益予想を下方修正　ホテル収入減 - ｄメニューニュース",
+  "京王電鉄、情報漏えいの補償検討 サイバー攻撃、悪用確認で - 河北新報オンライン",
+  "京王電鉄、情報漏えいの補償検討 - OANDA証券"
+ ],
+ "disclosures": [],
+ "calc": {
+  "fundamental": null,
+  "investor": null
+ }
+}
