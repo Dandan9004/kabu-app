@@ -1,0 +1,82 @@
+{
+ "code": "9433",
+ "name": "KDDI",
+ "sector": "情報・通信業",
+ "market": "プライム（内国株式）",
+ "media_count": 43,
+ "news": [
+  {
+   "count": 3,
+   "date": "2026-12-08",
+   "title": "KDDIアイレット、AWSパートナーアワードの自動車・製造業部門でAPJファイナリストに選出 2枚目の写真・画像",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTnJMWGRmY1NNd0MzbERud2wzaXJEZWhkZTF0VHZnVWZwbkIzd2l2TnpsT1d2Ymlib0lwYUYtVHVjdXNmNTlFNTRkZS1iSVB2Y0lpYk5rak1xbTJnZjNmbzVHMXpubElmUmphcE9uQ1lQQQ?oc=5",
+   "outlets": "レスポンス（Response.jp）・レスポンス（Response.jp） ほか1"
+  },
+  {
+   "count": 3,
+   "date": "2026-12-07",
+   "title": "INFOBAR ZEROの予約が想定超え、KDDI「発売日のお届けが難しくなる場合」も",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EMTlnVjlTOVR2V1hEZGZNRHNfZDN0UENYMkFWN0IxazlVRnBKT3ptZzZHSGVtc3EzMTN4dTZ6TWlGTGlqT2pna01DRVliZXFsTjF6R0EyMTRXQmhpZHJocEpnUzJKNTQ?oc=5",
+   "outlets": "テクノエッジ TechnoEdge・shiritomo ほか1"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-12",
+   "title": "KDDIとJFA、奄美大島で子供向けサッカーイベント 中村俊輔さんらが参加",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mYmZhVGJJX1JzUDhHOVdia3BKQTZmODBuTUhRWkxJMmJsaElDbjVTbmdyblkzU0ZGczU0U1FUVGNmcFNycnNDREtNUjVkZFBtd25YQlRUSUJEMmdMYzJId1dPZmphY00?oc=5",
+   "outlets": "ケータイ Watch・ライブドアニュース"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-11",
+   "title": "KDDIアジャイル開発センター、ドローンを活用したクマ対策システムの連携・自動通知機能を2週間で開発",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9saDRsazU3TU1Sd1RmcnJpMkxIWEhLdE56NFN0dUg5ZGh2d1Q3SW1JelZPVWs1MDhBdnJnY1ZkeEhaX19NWkFIM2VkWklNNDlWekJ6TW8zbTBhS1NyYm9jMl80Y1ZxbnlvLWc?oc=5",
+   "outlets": "ドローンジャーナル・千葉テレビ放送株式会社"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-11",
+   "title": "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfMGk1b2VuZlNqYlU2RUtnMHpCZThTQXRaaXF5eFlYek9uWmkybmtIaTU3Tm1uQjc4ZGVOQTVYUThjcTY0eDVZZGlyN2c0MlFJYmJudG9CRG45dWRCS01mSGs2NHNDNXM?oc=5",
+   "outlets": "クラウド Watch・マイナビニュース"
+  }
+ ],
+ "headlines": [
+  "KDDIとJFA、奄美大島で子供向けサッカーイベント 中村俊輔さんらが参加 - ケータイ Watch",
+  "ソフトバンクの5G SAが急拡大も、接続率やサブブランド展開に課題　KDDIを超えられるか：石野純也のMobile Eye（1/2 ページ） - ITmedia Mobile - ITmedia",
+  "KDDIとJFA、奄美大島で子供向けサッカーイベント 中村俊輔さんらが参加 - ライブドアニュース",
+  "KDDI松田社長「AIはいずれ同質化する」 勝負は壊されにくい価値に - 日経ビジネス電子版",
+  "KDDIアジャイル開発センター、ドローンを活用したクマ対策システムの連携・自動通知機能を2週間で開発 - ドローンジャーナル",
+  "日本の通信を守るKDDIのエンジニアを毎年100人育成する「Red Hat Learning Subscription」 - ITmedia",
+  "海の上でも、つながる安心を。au Starlink フェリーWi-Fiで変わる太平洋フェリー40時間の船旅 - Spark Journal by KDDI",
+  "KDDI、東証に改善状況を報告 広告子会社の架空取引問題で - 日本経済新聞",
+  "KDDI、ネットワークとセキュリティ運用の問い合わせ窓口を一元化する「KDDIマネージドセキュリティサービス powered by LAC」を提供 - クラウド Watch",
+  "KDDIテクノロジー、フィジカルAIコントローラーとGemini Robotics-ERの連携構成を12/16・17「PHAISE 2026 冬」で公開 - ロボスタ",
+  "KDDI、UQ mobileに端末返却型プログラム 特典利用料は最大2万2000円 - BigGo ファイナンス",
+  "KDDI「ドローンを必要ときに呼べる」サービスに「ニーズは確実にある」 全国に1000拠点のポート設置へ｜Infoseekニュース - Infoseek",
+  "株式会社デジタルガレージとKDDI株式会社が株式会社カカクコム＜2371＞株式の変更報告書を提出 - ｄメニューニュース",
+  "KDDIアジャイル開発センター、ドローンを活用したクマ対策システムの連携・自動通知機能を2週間で開発 - 千葉テレビ放送株式会社",
+  "【オンライン診療受診施設】Osaka Metroが駅構内に設置／医療法人錦秀会、KDDIと - ドラビズ on-line",
+  "福島県檜枝岐村 シカから尾瀬国立公園を守るために自動撮影カメラを活用し対策 - KDDI",
+  "2025年度「経営マネジメント講座」受講生による同窓会・KDDI高輪本社見学会を開催しました。 - 埼玉大学",
+  "KDDI、羽生結弦のXRシアター作品『氷奏のゼロ』を全国8会場で上映 - Mogura VR",
+  "「OPPO Find X10」をauから12月17日に発売 - KDDI ニュースルーム",
+  "KDDI、ネットワークとセキュリティの運用窓口を一元化し提供する新サービス - マイナビニュース"
+ ],
+ "disclosures": [
+  {
+   "date": "2026-12-11",
+   "time": "16:00",
+   "code": "9433",
+   "name": "ＫＤＤＩ",
+   "title": "東京証券取引所への「改善状況報告書」の提出に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261211595270.pdf",
+   "important": false,
+   "bad": false
+  }
+ ],
+ "calc": {
+  "fundamental": null,
+  "investor": null
+ }
+}
