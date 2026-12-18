@@ -1,0 +1,172 @@
+{
+ "code": "4666",
+ "name": "パーク24",
+ "sector": "不動産業",
+ "market": "プライム（内国株式）",
+ "media_count": 25,
+ "news": [
+  {
+   "count": 4,
+   "date": "2026-12-17",
+   "title": "パーク24「脆弱性把握も対応とらず」ーーー個人情報保護委員会が指摘 社長「23年間の経験で新社長をサポート」",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LRUxMNFJ4b0VlU1VJbmNscTU5RktQaVU1MVpYMlBGdzk0a1hRUFMyYU1IQVBqZERFLTVrTnJPSmp0ZFRlQmRkYXUtSmJZcldZLWpjZDMyeFdmTUdLMFVPOTJUc1l3cGpLckNQeG5EaDlTN1J3Sk1NRHlHX0w?oc=5",
+   "outlets": "日テレNEWS NNN・INTERNET Watch ほか2"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-17",
+   "title": "パーク24、行政指導「そのまま受け入れることは困難」 情報漏洩巡り",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JV1dwcmxfSDA4WnhLUVktby0tTDF3M2lDSjJ3TVpHWGVRb0FLQ3ZITVI2dWJ2RGxIRk1mT1dYUU1BRXVfMGw4NlRvVUpVa3k5QnV3MnoyTnVJTjZfTFhRSUV5OUNjcElwemY0Uw?oc=5",
+   "outlets": "日本経済新聞・朝日新聞"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-16",
+   "title": "「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBSk1QeVpRd2RheG9adVFmT0dGeFVNcVNNbHJXWE9SQWczZHlyRDRTYnA2alF4OVNIXzZmRHFrdU5QeUdiVG04T2I0WHhEQVA5VFZLNWc2TUF5dFhjTjF3?oc=5",
+   "outlets": "NHKニュース・FNNプライムオンライン"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-16",
+   "title": "【これまでの経緯】“タイムズカー個人情報漏洩” 辞任発表したパーク24の西川社長、初めてオンラインで説明・謝罪も…音声のみで出席し姿は見せず 集団訴訟の動きについては「コメント差し控える」",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XREg3M21BNHkzd1k4bV9DaF9rZmsyOFlSc0p5ckF0ekZteGt3RUZFVnRxczNXLU9TTkhPbEhydnUwdjZETFdGbTFUUGhmNlktd0VwNGdPU2FxTjdGall5XzZFVlFyUlRpeUZOUEJKUllpQQ?oc=5",
+   "outlets": "テレ朝NEWS・東京報道新聞"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-16",
+   "title": "パーク24社長が引責辞任 免許証の画像漏洩問題で – Quebee キュエビー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIb2JIYjUwNjNVdkZfX3FheGFlNEg3RTJtRmNKakNBYV9aSUpvdk9GaUY3ZUlaZlRub1RndEQyeWx3S09EejhYN25LQmRGbEM1Z3ptY0F2cGk?oc=5",
+   "outlets": "QAB 琉球朝日放送・HOME広島ホームテレビ"
+  }
+ ],
+ "headlines": [
+  "パーク24・西川社長の会見になかった「指導」の全容――直後に個情委が公表したこと 漏洩は経営判断の不備か（1/2 ページ） - 乗りものニュース",
+  "パーク24、情報漏洩巡る行政指導に異論を表明 脆弱性対応の評価に相違 - 日経クロステック",
+  "パーク24、タイムズカーの情報漏えいで再発防止策を強化 セキュリティ投資25億円を計画、決済・ポイント提携先との契約への影響はなし - ペイメントナビ",
+  "パーク24 行政指導は「受け入れ困難」 個人情報の漏えいめぐり - テレ東BIZ",
+  "パーク24、行政指導「そのまま受け入れることは困難」 情報漏洩巡り - 日本経済新聞",
+  "パーク24「脆弱性把握も対応とらず」ーーー個人情報保護委員会が指摘 社長「23年間の経験で新社長をサポート」 - 日テレNEWS NNN",
+  "個人情報保護委員会、不正アクセスの件を受けパーク24とタイムズモビリティに行政指導 - INTERNET Watch",
+  "パーク24、行政指導「認識と異なる」 個人情報保護委の指摘に - 朝日新聞",
+  "個情委、パーク24などに行政指導 身分証画像235万人分漏洩などの問題で - 日経クロステック Active",
+  "個人情報保護委員会とパーク24などへの行政指導 タイムズカー679万人分漏えい - サイバーセキュリティ.com",
+  "「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上 - NHKニュース",
+  "【これまでの経緯】“タイムズカー個人情報漏洩” 辞任発表したパーク24の西川社長、初めてオンラインで説明・謝罪も…音声のみで出席し姿は見せず 集団訴訟の動きについては「コメント差し控える」 - テレ朝NEWS",
+  "パーク24西川社長が謝罪 タイムズカー情報漏えい後初めて - 毎日新聞",
+  "タイムズカーを運営する「パーク24」 免許証流出で西川社長謝罪 10月以降の退会者数増加 対象会員の15％が3000円分を受け取り済み - TBS NEWS DIG",
+  "【速報】個人情報保護委がパーク24に指導 - 47NEWS",
+  "パーク24社長が引責辞任 免許証の画像漏洩問題で – Quebee キュエビー - QAB 琉球朝日放送",
+  "パーク24社長が引責辞任 免許証の画像漏洩問題 代表権のない会長に - HOME広島ホームテレビ",
+  "「タイムズカー」を運営するパーク24に行政指導 顧客に3000円相当の見舞金 - FNNプライムオンライン",
+  "＜新社長＞パーク24は実貴氏 - 産経ニュース",
+  "パーク24の西川社長が引責辞任へ タイムズカー流出で後任に實貴氏 - 東京報道新聞"
+ ],
+ "disclosures": [
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "2026年10月期　決算短信［日本基準］（連結）",
+   "url": "https://www.release.tdnet.info/inbs/140120261214596277.pdf",
+   "important": true,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "2026年10月期　決算補足資料（Data Book）",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596909.pdf",
+   "important": false,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "減損損失による特別損失の計上に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596918.pdf",
+   "important": true,
+   "bad": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "剰余金の配当に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596925.pdf",
+   "important": true,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "タイムズカーWebシステムへの不正アクセスによる個人情報漏えいに関する再発防止策およびガバナンス強化策について",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596931.pdf",
+   "important": false,
+   "bad": true
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "代表取締役の異動に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596962.pdf",
+   "important": false,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "役員体制ならびに主要子会社の役員体制について",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596973.pdf",
+   "important": false,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "取締役（監査等委員である取締役を除く）候補者の選任に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596984.pdf",
+   "important": false,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "監査等委員である取締役候補者の選任に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596992.pdf",
+   "important": false,
+   "bad": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "16:00",
+   "code": "4666",
+   "name": "パーク２４",
+   "title": "譲渡制限付株式報酬としての自己株式の処分に関するお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261215596997.pdf",
+   "important": true,
+   "bad": false
+  }
+ ],
+ "calc": {
+  "fundamental": null,
+  "investor": null
+ }
+}
