@@ -1,0 +1,64 @@
+{
+ "code": "1813",
+ "name": "不動テトラ",
+ "sector": "建設業",
+ "market": "プライム（内国株式）",
+ "media_count": 13,
+ "news": [
+  {
+   "count": 4,
+   "date": "2026-12-28",
+   "title": "不動テトラ株がストップ高気配 鹿島が1株5800円でTOBと発表",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtVS1zakFpSFpIR0g5THhUVFk3a0Fxa0c3RWQ0S1BKYmhVTG00a1JyMGxRcDZmNWZkSU4tcnJ5d1R6cE1tVUkzRnpEQ0lxYlE4Z1FoYldScVI0cm5LYmJlUk1qVUZIdUlsbHZnaw?oc=5",
+   "outlets": "日本経済新聞・Infoseek ほか2"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-30",
+   "title": "鹿島が「テトラポッド」の不動テトラにTOB、子会社化へ",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1UGtqbFJLeV9HVXdhZ2RvQk9LSmlXcE8xNWlZODVNQjJVcW5MQXV4czBHTzJpM0h0eDlFZ292RVlZWHhzektpNGctdw?oc=5",
+   "outlets": "LOGI-BIZ online・建設通信新聞Digital"
+  },
+  {
+   "count": 2,
+   "date": "2026-12-28",
+   "title": "ホットストック：不動テトラがストップ高買い気配、鹿島によるＴＯＢを材料視",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1KME5mUW44MlhIMUx2aGN6cDUzeE0yY0k3NHo0Q2ZLeC1Eb1E2elNtaHQzR3ROMUR0YmdrZE9aZ0tsWTBzcVBBUUticGhNbWgxSE1nY19ZX2pPczRDY3NESzVFemRhVW5RbzR3YTlFU0VqMVVYZXZn?oc=5",
+   "outlets": "TradingView・TradingView"
+  },
+  {
+   "count": 1,
+   "date": "2026-12-30",
+   "title": "＜特別気配＞ 不動テトラ、サイバトラス、セキュアヴェが買い気配",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnZ09sVl8zQzd2UlJZOVpYZ3FYMU1rZ2ktR21yVllwMzN5SFRxRmY4Wk5VeTVQVzBzOGtTY1AyQkxmbEx4djEtVlNaNzFrUHJfbUFRa3BqOE1QTDV5VXF3bw?oc=5",
+   "outlets": "株探"
+  },
+  {
+   "count": 1,
+   "date": "2026-12-30",
+   "title": "前日に動いた銘柄 part1不動テトラ、インテグループ、イーディーピーなど 執筆 Fisco",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kYy1QZDUzT211NENWR01zT2JvRC1jZzhJR1pRdXZSZDlNUVNTTFJDdmJFa3pPdy1QRHJQNkNYc2JQMzR0dHpMQ1pPYkY5aXF6SzlQY04xT2RKNXNvS3ZMRGl2LWdVWDVNQ3FSbGpuUzY?oc=5",
+   "outlets": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース"
+  }
+ ],
+ "headlines": [
+  "鹿島が「テトラポッド」の不動テトラにTOB、子会社化へ - LOGI-BIZ online",
+  "＜特別気配＞ 不動テトラ、サイバトラス、セキュアヴェが買い気配 - 株探",
+  "前日に動いた銘柄 part1不動テトラ、インテグループ、イーディーピーなど 執筆 Fisco - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+  "出来高変化率ランキング（14時台）〜インフォメティス、不動テトラなどがランクイン - ｄメニューニュース",
+  "鹿島、不動テトラにTOB - 建設通信新聞Digital",
+  "東証、12月30日に不動テトラなど2銘柄の制限値幅上限を拡大 - Traders Union",
+  "不動テトラ株がストップ高気配 鹿島が1株5800円でTOBと発表 - 日本経済新聞",
+  "ホットストック：不動テトラがストップ高買い気配、鹿島によるＴＯＢを材料視 - TradingView",
+  "不動テトラが8連騰､鹿島によるTOB価格にサヤ寄せ - 四季報オンライン",
+  "ホットストック：不動テトラがストップ高買い気配、鹿島によるＴＯＢを材料視 - TradingView",
+  "鹿島建設、不動テトラ株を1株5,800円でTOB―買付代金は約626億円 - Infoseek",
+  "鹿島建設、不動テトラ株を1株5,800円でTOB―買付代金は約626億円 - ライブドアニュース",
+  "鹿島建設、不動テトラ株を1株5,800円でTOB―買付代金は約626億円 - UQライフ"
+ ],
+ "disclosures": [],
+ "calc": {
+  "fundamental": null,
+  "investor": null
+ }
+}
